@@ -10752,6 +10752,16 @@
 		)
 		(uuid "8f620163-8013-437e-960d-d0d60cf258da")
 	)
+	(text "32p header\nplacement markers"
+		(exclude_from_sim no)
+		(at 231.14 212.725 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "9f43575d-9d65-424c-9a5a-f4c969a037ee")
+	)
 	(junction
 		(at 171.45 195.58)
 		(diameter 0)
@@ -10842,7 +10852,7 @@
 	)
 	(polyline
 		(pts
-			(xy 276.225 193.04) (xy 276.225 207.645)
+			(xy 276.225 193.04) (xy 276.225 207.01)
 		)
 		(stroke
 			(width 0)
@@ -11172,7 +11182,7 @@
 	)
 	(polyline
 		(pts
-			(xy 276.225 207.645) (xy 247.015 207.645)
+			(xy 276.225 207.01) (xy 247.015 207.01)
 		)
 		(stroke
 			(width 0)
@@ -11370,6 +11380,16 @@
 		)
 		(uuid "58511324-ff67-4d09-9f4d-308b2b3eea6f")
 	)
+	(polyline
+		(pts
+			(xy 245.745 208.915) (xy 245.745 222.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5878a0bb-eb90-49a5-9cc2-a9f91f460af0")
+	)
 	(wire
 		(pts
 			(xy 163.83 78.74) (xy 163.83 66.04)
@@ -11419,6 +11439,16 @@
 			(type default)
 		)
 		(uuid "60185f97-3de6-43b9-a75e-8e6e553c49b5")
+	)
+	(polyline
+		(pts
+			(xy 216.535 208.915) (xy 216.535 222.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "602d447d-f5aa-45d5-af13-ec1f9e690555")
 	)
 	(wire
 		(pts
@@ -11532,7 +11562,7 @@
 	)
 	(polyline
 		(pts
-			(xy 245.745 193.04) (xy 245.745 217.805)
+			(xy 245.745 193.04) (xy 245.745 207.01)
 		)
 		(stroke
 			(width 0)
@@ -11952,7 +11982,7 @@
 	)
 	(polyline
 		(pts
-			(xy 245.745 217.805) (xy 216.535 217.805)
+			(xy 245.745 207.01) (xy 216.535 207.01)
 		)
 		(stroke
 			(width 0)
@@ -12002,7 +12032,7 @@
 	)
 	(polyline
 		(pts
-			(xy 247.015 193.04) (xy 247.015 207.645)
+			(xy 247.015 193.04) (xy 247.015 207.01)
 		)
 		(stroke
 			(width 0)
@@ -12060,6 +12090,16 @@
 		)
 		(uuid "ae262373-0948-44d1-85ce-11910aae0da2")
 	)
+	(polyline
+		(pts
+			(xy 245.745 222.885) (xy 216.535 222.885)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2b9865f-c8fc-4f3f-8751-98fc27316aa3")
+	)
 	(wire
 		(pts
 			(xy 41.91 80.01) (xy 41.91 66.04)
@@ -12112,7 +12152,7 @@
 	)
 	(polyline
 		(pts
-			(xy 216.535 193.04) (xy 216.535 217.805)
+			(xy 216.535 193.04) (xy 216.535 207.01)
 		)
 		(stroke
 			(width 0)
@@ -12289,6 +12329,16 @@
 			(type default)
 		)
 		(uuid "ee7b76aa-69c1-4643-ab74-76e70ecca923")
+	)
+	(polyline
+		(pts
+			(xy 216.535 208.915) (xy 245.745 208.915)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eee0741d-77e4-415b-ba4a-84c7969462cf")
 	)
 	(wire
 		(pts
@@ -16597,7 +16647,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 220.98 213.36 0)
+		(at 220.98 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16606,7 +16656,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e4ed374-30c5-44a6-9949-ad9f6015442e")
 		(property "Reference" "J8"
-			(at 223.52 212.0899 0)
+			(at 223.52 217.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16614,8 +16664,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "P1x16"
-			(at 223.52 214.6299 0)
+		(property "Value" "P1x32"
+			(at 223.52 219.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16624,7 +16674,7 @@
 			)
 		)
 		(property "Footprint" "header_placement:header_loc"
-			(at 220.98 213.36 0)
+			(at 220.98 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16633,7 +16683,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 220.98 213.36 0)
+			(at 220.98 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16641,8 +16691,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1x16 pin socket"
-			(at 220.98 213.36 0)
+		(property "Description" "1x32 pin socket"
+			(at 220.98 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16650,8 +16700,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C350305"
-			(at 220.98 213.36 0)
+		(property "LCSC" "C56435456"
+			(at 220.98 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16670,7 +16720,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 233.68 213.36 0)
+		(at 233.68 218.44 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16679,7 +16729,7 @@
 		(fields_autoplaced yes)
 		(uuid "53638098-7a39-4afe-8974-99b965ac4099")
 		(property "Reference" "J11"
-			(at 236.22 212.0899 0)
+			(at 236.22 217.1699 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16687,8 +16737,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "P1x16"
-			(at 236.22 214.6299 0)
+		(property "Value" "P1x32"
+			(at 236.22 219.7099 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16697,7 +16747,7 @@
 			)
 		)
 		(property "Footprint" "header_placement:header_loc"
-			(at 233.68 213.36 0)
+			(at 233.68 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16706,7 +16756,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 233.68 213.36 0)
+			(at 233.68 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16714,8 +16764,8 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "1x16 pin socket"
-			(at 233.68 213.36 0)
+		(property "Description" "1x32 pin socket"
+			(at 233.68 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16723,8 +16773,8 @@
 				(hide yes)
 			)
 		)
-		(property "LCSC" "C350305"
-			(at 233.68 213.36 0)
+		(property "LCSC" "C56435456"
+			(at 233.68 218.44 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16877,7 +16927,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 233.68 208.28 0)
+		(at 233.68 202.565 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -16886,7 +16936,7 @@
 		(fields_autoplaced yes)
 		(uuid "5564a73f-d2ab-44da-97d7-8a79d8fc8de5")
 		(property "Reference" "J10"
-			(at 236.22 207.0099 0)
+			(at 236.22 201.2949 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16895,7 +16945,7 @@
 			)
 		)
 		(property "Value" "P1x16"
-			(at 236.22 209.5499 0)
+			(at 236.22 203.8349 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16904,7 +16954,7 @@
 			)
 		)
 		(property "Footprint" "header_placement:header_loc"
-			(at 233.68 208.28 0)
+			(at 233.68 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16913,7 +16963,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 233.68 208.28 0)
+			(at 233.68 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16922,7 +16972,7 @@
 			)
 		)
 		(property "Description" "1x16 pin socket"
-			(at 233.68 208.28 0)
+			(at 233.68 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16931,7 +16981,7 @@
 			)
 		)
 		(property "LCSC" "C350305"
-			(at 233.68 208.28 0)
+			(at 233.68 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -17077,79 +17127,6 @@
 			(project "Polygonus-Universal-Base"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "#PWR014")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 233.68 203.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "678cdd2a-d51c-41ff-bf24-356ba28e659a")
-		(property "Reference" "J9"
-			(at 236.22 201.9299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "P1x16"
-			(at 236.22 204.4699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "header_placement:header_loc"
-			(at 233.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 233.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1x16 pin socket"
-			(at 233.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C350305"
-			(at 233.68 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project "Polygonus-Universal-Base"
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -18352,79 +18329,6 @@
 			(project "Polygonus-Universal-Base"
 				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
 					(reference "J13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Mechanical:Fiducial")
-		(at 220.98 203.2 0)
-		(unit 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a3db4378-645b-4755-8398-bc17db0d2b8e")
-		(property "Reference" "J6"
-			(at 223.52 201.9299 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "P1x16"
-			(at 223.52 204.4699 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "header_placement:header_loc"
-			(at 220.98 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Datasheet" "~"
-			(at 220.98 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "Description" "1x16 pin socket"
-			(at 220.98 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(property "LCSC" "C350305"
-			(at 220.98 203.2 0)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(hide yes)
-			)
-		)
-		(instances
-			(project ""
-				(path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55"
-					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -20735,7 +20639,7 @@
 	)
 	(symbol
 		(lib_id "Mechanical:Fiducial")
-		(at 220.98 208.28 0)
+		(at 220.98 202.565 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -20744,7 +20648,7 @@
 		(fields_autoplaced yes)
 		(uuid "fa78b9ee-1608-4d8f-acfa-957e80ab2a24")
 		(property "Reference" "J7"
-			(at 223.52 207.0099 0)
+			(at 223.52 201.2949 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20753,7 +20657,7 @@
 			)
 		)
 		(property "Value" "P1x16"
-			(at 223.52 209.5499 0)
+			(at 223.52 203.8349 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20762,7 +20666,7 @@
 			)
 		)
 		(property "Footprint" "header_placement:header_loc"
-			(at 220.98 208.28 0)
+			(at 220.98 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20771,7 +20675,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 220.98 208.28 0)
+			(at 220.98 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20780,7 +20684,7 @@
 			)
 		)
 		(property "Description" "1x16 pin socket"
-			(at 220.98 208.28 0)
+			(at 220.98 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20789,7 +20693,7 @@
 			)
 		)
 		(property "LCSC" "C350305"
-			(at 220.98 208.28 0)
+			(at 220.98 202.565 0)
 			(effects
 				(font
 					(size 1.27 1.27)
